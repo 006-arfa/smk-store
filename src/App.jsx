@@ -11,7 +11,7 @@ function App() {
   const [loading, setLoading] = useState(true);
 
   // Endpoint MockAPI Siswa
-  const API_URL = "https://69835edb9c3efeb892a5872f.mockapi.io/products";
+  const API_URL = "https://6983e53b885008c00daf9359.mockapi.io/smk-store";
 
   useEffect(() => {
     fetch(API_URL)
@@ -69,7 +69,7 @@ function App() {
       />
 
       <main className="container">
-        <h1 className="hero-title">Our Products</h1>
+        <h1 className="hero-title">Produk Kami</h1>
         {loading ? <p style={{textAlign:'center'}}>⏳ Loading Page...</p> : 
           <ProductList products={products} onAddToCart={addToCart} />
         }

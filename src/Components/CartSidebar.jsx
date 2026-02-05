@@ -34,9 +34,9 @@ function CartSidebar({ isOpen, closeCart, cartItems = [], updateQty }) {
         {/* HEADER */}
         <div className="cart-header">
           <h2>
-            {view === "cart" && "Cart"}
-            {view === "qr" && "Payment"}
-            {view === "struk" && "Digital Receipt"}
+            {view === "cart" && "Keranjang"}
+            {view === "qr" && "Pembayaran"}
+            {view === "struk" && "Struk Digital"}
           </h2>
           <button className="close-btn" onClick={handleClose}>
             &times;
@@ -49,7 +49,7 @@ function CartSidebar({ isOpen, closeCart, cartItems = [], updateQty }) {
             <>
               {cartItems.length === 0 ? (
                 <p style={{ textAlign: "center", marginTop: "40px" }}>
-                  Cart is empty 😢
+                  Keranjang Kamu kosong
                 </p>
               ) : (
                 cartItems.map((item) => (
@@ -115,7 +115,7 @@ function CartSidebar({ isOpen, closeCart, cartItems = [], updateQty }) {
                 style={{ background: "#16a34a", marginTop: 20 }}
                 onClick={() => setView("struk")}
               >
-                Confirm Payment
+                Konfirmasi pembayaran
               </button>
             </div>
           )}
@@ -163,7 +163,7 @@ function CartSidebar({ isOpen, closeCart, cartItems = [], updateQty }) {
                 style={{ marginTop: 15 }}
                 onClick={handleClose}
               >
-                Done
+                Selesai
               </button>
             </div>
           )}
@@ -185,7 +185,7 @@ function CartSidebar({ isOpen, closeCart, cartItems = [], updateQty }) {
             </div>
 
             <button className="checkout-btn" onClick={() => setView("qr")}>
-              Pay Now
+              Bayar sekarang
             </button>
           </div>
         )}

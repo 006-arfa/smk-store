@@ -30,7 +30,7 @@ function ProductCard({ item, onAddToCart }) {
         <div className="card-footer">
           <span className="price">{formatRupiah(item.price)}</span>
           <button className="btn-add" onClick={() => onAddToCart(item)}>
-            + Add
+            + Tambah
           </button>
         </div>
       </div>
